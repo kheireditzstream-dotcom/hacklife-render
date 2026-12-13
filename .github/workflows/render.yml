@@ -56,7 +56,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip paket-push.zip bila ada
         run: |
-          ZIP=paket-push.zip; [ -f paket-90s.zip ] && ZIP=paket-90s.zip; [ -f paket-video004.zip ] && ZIP=paket-video004.zip
+          ZIP=paket-push.zip; [ -f paket-90s.zip ] && ZIP=paket-90s.zip; [ -f paket-002.zip ] && ZIP=paket-002.zip
           if [ -f "$ZIP" ]; then unzip -o "$ZIP"; echo "$ZIP ter-unzip"; fi
           test -f engine/package.json
           # Preflight gagal-cepat: file yang diimpor scene.js wajib ada
@@ -119,7 +119,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip paket-push.zip bila ada (buat voice.wav)
         run: |
-          ZIP=paket-push.zip; [ -f paket-90s.zip ] && ZIP=paket-90s.zip; [ -f paket-video004.zip ] && ZIP=paket-video004.zip
+          ZIP=paket-push.zip; [ -f paket-90s.zip ] && ZIP=paket-90s.zip; [ -f paket-002.zip ] && ZIP=paket-002.zip
           if [ -f "$ZIP" ]; then unzip -o "$ZIP"; fi
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
