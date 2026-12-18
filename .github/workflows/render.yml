@@ -10,11 +10,11 @@ on:
       slug:
         description: "Slug video (folder videos/<slug>/)"
         required: true
-        default: "drama-09"
+        default: "drama-10"
       duration:
         description: "Durasi detik"
         required: true
-        default: "109.08"
+        default: "109.51"
       chunk_seconds:
         description: "Detik per potongan"
         required: true
