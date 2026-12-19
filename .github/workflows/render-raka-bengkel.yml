@@ -83,7 +83,7 @@ jobs:
         working-directory: engine
         run: npm ci --no-audit --no-fund
       - name: CRF 17 (standar 1080p)
-        run: sed -i "s/'-crf', '20'/'-crf', '17'/" engine/render.cjs
+        run: if [ -f engine/render.cjs ]; then sed -i "s/'-crf', '20'/'-crf', '17'/" engine/render.cjs; fi
       - name: Render potongan ${{ matrix.i }}
         env:
           T0: ${{ matrix.t0 }}
